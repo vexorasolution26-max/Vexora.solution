@@ -122,12 +122,12 @@ export function Footer() {
           </div>
         </div>
 
-        {/* Personalized Big & Bold VEXORA Hallmark */}
-        <div ref={ref} className="mt-16 border-t border-white/10 pt-10">
+      {/* Personalized Big & Bold VEXORA Hallmark */}
+        <div ref={ref} className="mt-14 border-t border-white/10 pt-8 sm:mt-16 sm:pt-10">
           <p
             aria-hidden="true"
             style={{ willChange: 'transform, opacity' }}
-            className={`select-none whitespace-nowrap text-center font-display text-[clamp(3rem,13.2vw,11.5rem)] font-extrabold leading-[0.9] tracking-[-0.03em] text-white/[0.07] transition-all duration-1000 ease-[cubic-bezier(0.22,1,0.36,1)] ${
+            className={`select-none whitespace-nowrap text-center font-display text-[clamp(2.5rem,13vw,11.5rem)] font-extrabold leading-[0.9] tracking-[-0.03em] text-white/[0.07] transition-all duration-1000 ease-[cubic-bezier(0.22,1,0.36,1)] ${
               visible ? 'translate-y-0 scale-100 opacity-100' : 'translate-y-8 scale-95 opacity-0'
             }`}
           >

@@ -67,7 +67,7 @@ export default function App() {
   }, []);
 
   return (
-    <div className="overflow-x-hidden bg-[#161717] font-sans text-white selection:bg-[#9EFF00] selection:text-[#111111]">
+    <div className="overflow-x-clip bg-[#161717] font-sans text-white selection:bg-[#9EFF00] selection:text-[#111111]">
       <GlowCursor
         color="#9EFF00"
         secondaryColor="#3B7A00"
@@ -106,7 +106,7 @@ export default function App() {
         target="_blank"
         rel="noreferrer"
         aria-label="Chat with VEXORA on WhatsApp"
-        className={`pressable fixed bottom-6 right-6 z-40 flex h-12 w-12 items-center justify-center rounded-full bg-[#9EFF00] text-[#111111] shadow-lg transition duration-300 hover:-translate-y-1 hover:bg-[#B4FF33] ${
+        className={`pressable fixed bottom-4 right-4 z-40 flex h-12 w-12 items-center justify-center rounded-full bg-[#9EFF00] text-[#111111] shadow-lg transition duration-300 hover:-translate-y-1 hover:bg-[#B4FF33] sm:bottom-6 sm:right-6 ${
           hideFloat ? 'pointer-events-none translate-y-6 opacity-0' : 'translate-y-0 opacity-100'
         } ${focusRing}`}
       >

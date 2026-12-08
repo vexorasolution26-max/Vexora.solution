@@ -12,8 +12,8 @@ export function Team() {
   }
 
   return (
-    <section id="team" className="bg-studio-grid scroll-mt-20 py-24 text-white lg:py-36">
-      <div ref={ref} className="relative z-10 mx-auto max-w-[1320px] px-6 lg:px-12">
+    <section id="team" className="bg-studio-grid scroll-mt-20 py-16 text-white sm:py-24 lg:py-36">
+      <div ref={ref} className="relative z-10 mx-auto max-w-[1320px] px-5 sm:px-6 lg:px-12">
         <div className="flex flex-wrap items-end justify-between gap-6">
           <div>
             <p className="text-xs font-semibold uppercase tracking-[0.16em] text-[#A1A1AA]">
@@ -26,7 +26,7 @@ export function Team() {
           <p className="text-sm text-[#A1A1AA]">Five builders. One shared vision.</p>
         </div>
 
-        <div className="mt-14 grid grid-cols-1 gap-6 min-[420px]:grid-cols-2 md:grid-cols-3 lg:grid-cols-5">
+        <div className="mt-12 grid grid-cols-1 gap-6 min-[360px]:grid-cols-2 sm:mt-14 md:grid-cols-3 lg:grid-cols-5">
           {team.map((person, index) => (
             <article
               key={person.id}
@@ -69,7 +69,7 @@ export function Team() {
                     target="_blank"
                     rel="noopener noreferrer"
                     aria-label={`View ${person.name}'s LinkedIn profile`}
-                    className={`pressable flex h-8 w-8 shrink-0 items-center justify-center rounded-full border border-white/15 bg-white/5 text-[#A1A1AA] transition duration-200 hover:-translate-y-0.5 hover:border-[#0A66C2] hover:bg-[#0A66C2] hover:text-white ${focusRing}`}
+                    className={`pressable flex h-9 w-9 shrink-0 items-center justify-center rounded-full border border-white/15 bg-white/5 text-[#A1A1AA] transition duration-200 hover:-translate-y-0.5 hover:border-[#0A66C2] hover:bg-[#0A66C2] hover:text-white sm:h-8 sm:w-8 ${focusRing}`}
                   >
                     <LinkedInIcon className="h-3.5 w-3.5" />
                   </a>

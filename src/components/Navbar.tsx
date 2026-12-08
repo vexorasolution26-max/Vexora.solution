@@ -108,7 +108,7 @@ export function Navbar() {
           aria-expanded={menuOpen}
           aria-controls="mobile-nav"
           onClick={() => setMenuOpen((prev) => !prev)}
-          className={`flex h-10 w-10 items-center justify-center rounded-full border border-white/15 text-white lg:hidden ${focusRing}`}
+          className={`flex h-11 w-11 items-center justify-center rounded-full border border-white/15 text-white lg:hidden ${focusRing}`}
         >
           <Icon name={menuOpen ? 'close' : 'menu'} />
         </button>
@@ -125,7 +125,7 @@ export function Navbar() {
         <nav
           id="mobile-nav"
           aria-label="Mobile navigation"
-          className="grid gap-1 border-t border-white/10 bg-[#161717] p-6 lg:hidden"
+          className="grid max-h-[calc(100dvh-5rem)] gap-1 overflow-y-auto border-t border-white/10 bg-[#161717] p-6 lg:hidden"
         >
           {navItems.map((item) => (
             <a

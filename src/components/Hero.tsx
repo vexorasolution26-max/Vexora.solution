@@ -100,15 +100,15 @@ export function Hero() {
   const fastLift = -(scrollOffset * 0.08);
 
   return (
-    <section id="home" className="bg-studio-grid relative overflow-hidden pt-32 sm:pt-36 lg:pt-40">
+    <section id="home" className="bg-studio-grid relative overflow-hidden pt-28 sm:pt-36 lg:pt-40">
       <HeroHanddrawnIllustration />
 
-      <div className="relative z-10 mx-auto max-w-[1320px] px-6 lg:px-12">
+      <div className="relative z-10 mx-auto max-w-[1320px] px-5 sm:px-6 lg:px-12">
         <div className="mx-auto max-w-4xl text-center">
-          <h1 className="font-display text-4xl font-bold leading-[1.12] tracking-tight text-white sm:text-5xl lg:text-[4rem]">
+          <h1 className="font-display text-[1.95rem] font-bold leading-[1.15] tracking-tight text-white min-[375px]:text-4xl sm:text-5xl lg:text-[4rem] lg:leading-[1.12]">
             <span className="block overflow-hidden py-1">
               <span className="hero-line-reveal inline-block">
-                <span className="inline-block -rotate-1.5 rounded-xl bg-[#9EFF00] px-4 py-1 text-[#111111]">
+                <span className="inline-block -rotate-1.5 rounded-xl bg-[#9EFF00] px-3 py-0.5 text-[#111111] sm:px-4 sm:py-1">
                   VEXORA
                 </span>{' '}
                 <span>Studio</span>
@@ -121,12 +121,12 @@ export function Hero() {
             </span>
           </h1>
 
-          <p className="hero-enter-delay-1 mx-auto mt-6 max-w-2xl text-base leading-relaxed text-[#A1A1AA] sm:text-lg">
+          <p className="hero-enter-delay-1 mx-auto mt-5 max-w-2xl text-sm leading-relaxed text-[#A1A1AA] sm:mt-6 sm:text-lg">
             We design and engineer fast, conversion-focused websites, e-commerce experiences, and
             custom web applications that help ambitious businesses stand out and grow.
           </p>
 
-          <div className="hero-enter-delay-2 mt-8 flex flex-wrap items-center justify-center gap-8">
+          <div className="hero-enter-delay-2 mt-7 flex flex-wrap items-center justify-center gap-x-8 gap-y-4 sm:mt-8">
             <CircularAction label="Start a Project" href="#contact" variant="lime" />
             <CircularAction
               label="Explore Our Work"
@@ -145,8 +145,8 @@ export function Hero() {
           className="pointer-events-none absolute inset-x-0 bottom-0 h-1/2 bg-white"
         />
 
-        <div className="relative mx-auto max-w-[1320px] px-6 pb-8 lg:px-12">
-          <div className="flex snap-x snap-mandatory gap-4 overflow-x-auto pb-4 sm:grid sm:grid-cols-2 sm:gap-5 sm:overflow-visible sm:pb-0 lg:grid-cols-4 lg:items-center">
+        <div className="relative mx-auto max-w-[1320px] px-5 pb-8 sm:px-6 lg:px-12">
+          <div className="-mx-5 flex snap-x snap-mandatory gap-4 overflow-x-auto px-5 pb-4 [scrollbar-width:none] sm:mx-0 sm:grid sm:grid-cols-2 sm:gap-5 sm:overflow-visible sm:px-0 sm:pb-0 lg:grid-cols-4 lg:items-center [&::-webkit-scrollbar]:hidden">
             {/* Card 1: Real Client Project */}
             <div
               style={{ transform: `translate3d(0, ${slowLift}px, 0)`, willChange: 'transform' }}

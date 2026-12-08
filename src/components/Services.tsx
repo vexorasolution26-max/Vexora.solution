@@ -36,14 +36,14 @@ function ServiceStagePreview({ icon }: { icon: string }) {
       />
     ) : null,
     grid: (
-      <div className="grid h-full grid-cols-2 gap-3 bg-[#F4F4F5] p-6">
-        <div className="rounded-xl bg-[#161717] p-4 text-white">
+      <div className="grid h-full grid-cols-2 gap-3 bg-[#F4F4F5] p-4 sm:p-6">
+        <div className="rounded-xl bg-[#161717] p-3 text-white sm:p-4">
           <p className="font-mono text-[10px] text-[#9EFF00]">ACTIVE USERS</p>
-          <p className="mt-2 font-display text-2xl font-bold">2,480</p>
+          <p className="mt-2 font-display text-xl font-bold sm:text-2xl">2,480</p>
         </div>
-        <div className="rounded-xl bg-[#9EFF00] p-4 text-[#111111]">
+        <div className="rounded-xl bg-[#9EFF00] p-3 text-[#111111] sm:p-4">
           <p className="font-mono text-[10px] font-bold">UPTIME</p>
-          <p className="mt-2 font-display text-2xl font-bold">99.9%</p>
+          <p className="mt-2 font-display text-xl font-bold sm:text-2xl">99.9%</p>
         </div>
         <div className="col-span-2 rounded-xl border border-black/10 bg-white p-4">
           <div className="flex items-center justify-between text-xs font-semibold text-[#111111]">
@@ -121,10 +121,10 @@ export function Services() {
   const activeService = services[activeIndex];
 
   return (
-    <section id="services" className="scroll-mt-20 bg-white py-24 text-[#111111] lg:py-36">
+    <section id="services" className="scroll-mt-20 bg-white py-16 text-[#111111] sm:py-24 lg:py-36">
       <div
         ref={ref}
-        className={`mx-auto max-w-[1320px] px-6 transition-all duration-700 ease-[cubic-bezier(0.22,1,0.36,1)] lg:px-12 ${
+        className={`mx-auto max-w-[1320px] px-5 transition-all duration-700 ease-[cubic-bezier(0.22,1,0.36,1)] sm:px-6 lg:px-12 ${
           visible ? 'translate-y-0 opacity-100' : 'translate-y-8 opacity-0'
         }`}
       >

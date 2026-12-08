@@ -53,11 +53,11 @@ export function Process() {
   return (
     <section
       id="process"
-      className="bg-studio-grid relative scroll-mt-20 border-t-4 border-[#9EFF00] py-24 text-white lg:py-36"
+      className="bg-studio-grid relative scroll-mt-20 border-t-4 border-[#9EFF00] py-16 text-white sm:py-24 lg:py-36"
     >
       <div
         ref={ref}
-        className={`relative z-10 mx-auto max-w-[1320px] px-6 transition-all duration-700 ease-[cubic-bezier(0.22,1,0.36,1)] lg:px-12 ${
+        className={`relative z-10 mx-auto max-w-[1320px] px-5 transition-all duration-700 ease-[cubic-bezier(0.22,1,0.36,1)] sm:px-6 lg:px-12 ${
           visible ? 'translate-y-0 opacity-100' : 'translate-y-8 opacity-0'
         }`}
       >

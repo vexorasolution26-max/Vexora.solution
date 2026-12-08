@@ -81,15 +81,15 @@ export function Contact() {
   return (
     <section
       id="contact"
-      className="scroll-mt-20 border-t border-white/10 bg-[#161717] py-24 text-white lg:py-36"
+      className="scroll-mt-20 border-t border-white/10 bg-[#161717] py-16 text-white sm:py-24 lg:py-36"
     >
       <div
         ref={ref}
-        className="mx-auto grid max-w-[1320px] gap-16 px-6 lg:grid-cols-2 lg:gap-24 lg:px-12"
+        className="mx-auto grid max-w-[1320px] gap-12 px-5 sm:gap-16 sm:px-6 lg:grid-cols-2 lg:gap-24 lg:px-12"
       >
         <div
           style={{ willChange: 'transform, opacity' }}
-          className={`transition-all duration-900 ease-[cubic-bezier(0.22,1,0.36,1)] ${
+          className={`min-w-0 transition-all duration-900 ease-[cubic-bezier(0.22,1,0.36,1)] ${
             visible ? 'translate-x-0 opacity-100' : '-translate-x-10 opacity-0'
           }`}
         >
@@ -145,10 +145,10 @@ export function Contact() {
                 href={item.href}
                 target={item.external ? '_blank' : undefined}
                 rel={item.external ? 'noreferrer' : undefined}
-                className={`pressable group flex items-center gap-4 py-4 transition hover:text-[#9EFF00] ${focusRing}`}
+                className={`pressable group flex items-center gap-3 py-4 transition hover:text-[#9EFF00] sm:gap-4 ${focusRing}`}
               >
                 <Icon name={item.icon} className="h-5 w-5 text-[#9EFF00]" />
-                <span className="w-24 shrink-0 text-xs uppercase tracking-wider text-[#A1A1AA]">
+                <span className="w-20 shrink-0 text-xs uppercase tracking-wider text-[#A1A1AA] sm:w-24">
                   {item.label}
                 </span>
                 <span className="min-w-0 break-all text-sm font-medium text-white group-hover:text-[#9EFF00]">
@@ -274,11 +274,11 @@ export function Contact() {
             </label>
           </div>
 
-          <div className="mt-7 flex flex-wrap items-center gap-6">
+          <div className="mt-7 flex flex-wrap items-center gap-x-6 gap-y-4">
             <button
               type="submit"
               disabled={status === 'submitting'}
-              className={`pressable group inline-flex items-center gap-3.5 text-sm font-bold text-white disabled:cursor-not-allowed disabled:opacity-60 ${focusRing}`}
+              className={`pressable group inline-flex min-h-11 items-center gap-3.5 text-sm font-bold text-white disabled:cursor-not-allowed disabled:opacity-60 ${focusRing}`}
             >
               <span className="border-b border-white/30 pb-0.5 transition group-hover:border-[#9EFF00]">
                 {status === 'submitting' ? 'Sending Inquiry...' : 'Send Project Inquiry'}
@@ -291,7 +291,7 @@ export function Contact() {
             <button
               type="button"
               onClick={handleWhatsAppClick}
-              className={`pressable inline-flex items-center gap-2 text-sm font-medium text-[#A1A1AA] transition hover:text-white ${focusRing}`}
+              className={`pressable inline-flex min-h-11 items-center gap-2 text-sm font-medium text-[#A1A1AA] transition hover:text-white ${focusRing}`}
             >
               <Icon name="chat" className="h-4 w-4 text-[#9EFF00]" />
               WhatsApp Instead

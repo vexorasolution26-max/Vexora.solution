@@ -6,10 +6,10 @@ export function About() {
   const { ref, visible } = useInView(0.12);
 
   return (
-    <section id="about" className="scroll-mt-20 bg-white py-24 text-[#111111] lg:py-36">
+    <section id="about" className="scroll-mt-20 bg-white py-16 text-[#111111] sm:py-24 lg:py-36">
       <div
         ref={ref}
-        className={`mx-auto max-w-[1320px] px-6 transition-all duration-700 ease-[cubic-bezier(0.22,1,0.36,1)] lg:px-12 ${
+        className={`mx-auto max-w-[1320px] px-5 transition-all duration-700 ease-[cubic-bezier(0.22,1,0.36,1)] sm:px-6 lg:px-12 ${
           visible ? 'translate-y-0 opacity-100' : 'translate-y-8 opacity-0'
         }`}
       >

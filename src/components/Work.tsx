@@ -12,11 +12,11 @@ export function Work() {
   return (
     <section
       id="our-work"
-      className="scroll-mt-20 border-t border-[#E4E4E7] bg-[#F5F5F4] py-24 text-[#111111] lg:py-36"
+      className="scroll-mt-20 border-t border-[#E4E4E7] bg-[#F5F5F4] py-16 text-[#111111] sm:py-24 lg:py-36"
     >
       <div
         ref={ref}
-        className={`mx-auto max-w-[1320px] px-6 transition-all duration-700 ease-[cubic-bezier(0.22,1,0.36,1)] lg:px-12 ${
+        className={`mx-auto max-w-[1320px] px-5 transition-all duration-700 ease-[cubic-bezier(0.22,1,0.36,1)] sm:px-6 lg:px-12 ${
           visible ? 'translate-y-0 opacity-100' : 'translate-y-8 opacity-0'
         }`}
       >
@@ -43,15 +43,15 @@ export function Work() {
               {/* Left: Editorial Underline Tabs + Tilted 3D Preview / Opening Ceremony Reel */}
               <div
                 style={{ willChange: 'transform, opacity' }}
-                className={`transition-all duration-900 ease-[cubic-bezier(0.22,1,0.36,1)] ${
+                className={`min-w-0 transition-all duration-900 ease-[cubic-bezier(0.22,1,0.36,1)] ${
                   visible ? 'translate-x-0 opacity-100' : '-translate-x-10 opacity-0'
                 }`}
               >
-                <div className="mb-5 flex items-center gap-7 border-b border-[#D4D4D8]">
+                <div className="mb-5 flex flex-wrap items-center gap-x-6 gap-y-2 border-b border-[#D4D4D8]">
                   <button
                     type="button"
                     onClick={() => setActiveMedia('preview')}
-                    className={`pressable relative -mb-px flex items-center gap-2 border-b-2 pb-3 text-xs font-semibold uppercase tracking-wider transition ${
+                    className={`pressable relative -mb-px flex min-h-11 items-center gap-2 border-b-2 pb-2 text-xs font-semibold uppercase tracking-wider transition ${
                       activeMedia === 'preview'
                         ? 'border-[#161717] text-[#111111]'
                         : 'border-transparent text-[#71717A] hover:text-[#111111]'
@@ -71,7 +71,7 @@ export function Work() {
                       setReelError(false);
                       setActiveMedia('reel');
                     }}
-                    className={`pressable relative -mb-px flex items-center gap-2 border-b-2 pb-3 text-xs font-semibold uppercase tracking-wider transition ${
+                    className={`pressable relative -mb-px flex min-h-11 items-center gap-2 border-b-2 pb-2 text-xs font-semibold uppercase tracking-wider transition ${
                       activeMedia === 'reel'
                         ? 'border-[#161717] text-[#111111]'
                         : 'border-transparent text-[#71717A] hover:text-[#111111]'
@@ -114,7 +114,7 @@ export function Work() {
                           playsInline
                           preload="metadata"
                           onError={() => setReelError(true)}
-                          className="block h-auto max-h-[520px] w-full object-contain"
+                          className="block h-auto max-h-[70vh] w-full object-contain sm:max-h-[520px]"
                         >
                           <source
                             src={`${import.meta.env.BASE_URL}videos/sln-launch-reel.mp4`}

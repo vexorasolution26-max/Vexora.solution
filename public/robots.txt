@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+# Add Sitemap: https://YOUR-VERIFIED-DOMAIN/sitemap.xml when the domain is confirmed.

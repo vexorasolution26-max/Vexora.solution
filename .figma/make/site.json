@@ -1,0 +1,10 @@
+{
+  "description": "VEXORA’s digital agency website showcases web development, design, and SEO services, helping businesses explore its work and connect about projects.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}

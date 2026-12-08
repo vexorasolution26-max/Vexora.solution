@@ -92,7 +92,13 @@ export function Work() {
 
                 {activeMedia === 'preview' ? (
                   <TiltedCard maxTilt={3.5}>
-                    <div className="group overflow-hidden rounded-2xl border border-black/10 bg-white shadow-[0_18px_40px_rgba(0,0,0,0.08)]">
+                    <a
+                      href={project.url}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      aria-label={`Visit ${project.name} live website`}
+                      className={`group block cursor-pointer overflow-hidden rounded-2xl border border-black/10 bg-white shadow-[0_18px_40px_rgba(0,0,0,0.08)] transition duration-300 hover:border-[#161717]/30 hover:shadow-[0_24px_50px_rgba(0,0,0,0.14)] ${focusRingLight}`}
+                    >
                       <img
                         src={project.image}
                         alt={project.imageAlt}
@@ -102,7 +108,7 @@ export function Work() {
                         decoding="async"
                         className="aspect-[16/10] w-full object-cover object-top transition duration-500 group-hover:scale-[1.02]"
                       />
-                    </div>
+                    </a>
                   </TiltedCard>
                 ) : (
                   <div className="overflow-hidden rounded-2xl border border-black/10 bg-[#161717] text-white shadow-[0_18px_40px_rgba(0,0,0,0.12)]">
